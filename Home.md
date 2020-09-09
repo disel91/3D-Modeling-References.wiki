@@ -4,7 +4,7 @@ Version 1.0 is now online!
 
 Ver 1.0 features:
 
-- Categories:
+ Categories:
  - Buildings
  - Characters
  - Cocpits
@@ -17,13 +17,13 @@ Ver 1.0 features:
  - Vehicles
  - Weapons
 
-- Categorized folder system
+ Categorized folder system
 
 Plans for Version 1.1
 
 Implement following features:
 
-- New categories:
+ New categories:
 
  - Decorations
  - Swords
