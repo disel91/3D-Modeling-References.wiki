@@ -41,9 +41,9 @@ Plans for Version 1.2
 
 Implement following features:
 
-Links for relevant tutorials.
+- Links for relevant tutorials.
 
 Implements following fixes:
 
-Ensure correct reference placement
-Ensure proper naming for reference material
+- Ensure correct reference placement
+- Ensure proper naming for reference material
